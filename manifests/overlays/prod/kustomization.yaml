@@ -3,9 +3,6 @@ kind: Kustomization
 resources:
 - ../../base
 images:
-- name: 007427784670.dkr.ecr.us-east-1.amazonaws.com/sample-app
-  newName: 007427784670.dkr.ecr.us-east-1.amazonaws.com/sample-app
-  newTag: 279030d
 - name: 372666940523.dkr.ecr.ap-south-1.amazonaws.com/sample-appp
   newName: 372666940523.dkr.ecr.ap-south-1.amazonaws.com/sample-appp
   newTag: 4ecab92
