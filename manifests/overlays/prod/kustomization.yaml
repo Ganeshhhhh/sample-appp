@@ -5,4 +5,4 @@ resources:
 images:
 - name: 372666940523.dkr.ecr.ap-south-1.amazonaws.com/sample-appp
   newName: 372666940523.dkr.ecr.ap-south-1.amazonaws.com/sample-appp
-  newTag: 4ecab92
+  newTag: "38502e9"
